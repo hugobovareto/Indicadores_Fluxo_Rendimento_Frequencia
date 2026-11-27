@@ -38,7 +38,9 @@ bncc = ['Arte',
         'Matemática',
         'Química',
         'Sociologia', 
-        'Ciências']
+        'Ciências',
+        'Ensino Religioso',
+        'Língua Espanhola']
 
 Classificação de Rendimento e Frequência dos Estudantes para os grupos:
 - Geral;
@@ -92,7 +94,7 @@ from dateutil.relativedelta import relativedelta
 # Carregar as 3 bases de dados:
 # RELATÓRIO GERAL DE MATRÍCULAS
 # Ler os dados do relatório geral de matrículas do SigEduc:
-df_matriculas = pd.read_excel(r"C:\Users\hugob\Downloads\20261029_Relatório Geral de Estudantes - Matrículas.xlsx", skiprows=2)
+df_matriculas = pd.read_excel(r"C:\Users\hugob\Downloads\20261118_Relatório Geral de Estudantes - Matrículas.xlsx", skiprows=2)
 
 
 # RELATÓRIO DE NOTAS DOS ESTUDANTES
@@ -226,7 +228,9 @@ bncc = ['Arte',
         'Matemática',
         'Química',
         'Sociologia', 
-        'Ciências']
+        'Ciências',
+        'Ensino Religioso',
+        'Língua Espanhola']
 
 
 df_notas = df_notas[df_notas['COMPONENTE CURRICULAR'].isin(bncc)]
